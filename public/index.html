@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手機價格觀測站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📱 手機價格觀測站</h1>
+
+  <div class="form-container">
+    <input type="date" id="date">
+    <input type="text" id="name" placeholder="手機名稱">
+    <input type="number" id="price" placeholder="價格">
+    <button onclick="addPhone()">新增資料</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>日期</th>
+        <th>手機名稱</th>
+        <th>價格</th>
+      </tr>
+    </thead>
+
+    <tbody id="phone-list">
+
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
